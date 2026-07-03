@@ -6,8 +6,11 @@
     "minor": 0,
     "patch": 0
   },
-  "keywords": ["indiancoin", "bsc"],
-  "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/ChatGPT%20Image%20Jul%202,%202026,%2008_23_58%20PM.png",
+  "keywords": [
+    "indiancoin",
+    "bsc"
+  ],
+  "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/logo.png",
   "tokens": [
     {
       "chainId": 56,
@@ -15,7 +18,7 @@
       "name": "IndianCoin",
       "symbol": "INDC",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/ChatGPT%20Image%20Jul%202,%202026,%2008_23_58%20PM.png"
+      "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/logo.png"
     }
   ]
 }
