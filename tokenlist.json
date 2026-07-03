@@ -1,0 +1,21 @@
+{
+  "name": "IndianCoin Token List",
+  "timestamp": "2026-07-03T00:00:00Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "keywords": ["indiancoin", "bsc"],
+  "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/ChatGPT%20Image%20Jul%202,%202026,%2008_23_58%20PM.png",
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0xB2D34aBB190Bd5f10650290274B3a5647F244548",
+      "name": "IndianCoin",
+      "symbol": "INDC",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/lakshyrawat/indiancoin-tokenlist/main/ChatGPT%20Image%20Jul%202,%202026,%2008_23_58%20PM.png"
+    }
+  ]
+}
